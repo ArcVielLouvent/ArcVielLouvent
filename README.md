@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0b1220,55:0f3d4a,100:0ea5a4&text=Armand%20Al-Farizy&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=AI%20systems%20that%20show%20their%20evidence&descAlignY=57&descSize=18" alt="Armand Al-Farizy" width="100%" />
+<img src="./assets/banner.svg" alt="Armand Al-Farizy: AI systems that show their evidence" width="100%" />
 
 <a href="https://www.linkedin.com/in/armandalfarizy">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3200&pause=1200&color=0EA5A4&center=true&vCenter=true&width=680&lines=AI+proposes.+A+human+signs.+The+system+decides.;Applied+Software+Engineering+%C2%B7+Telkom+University;Looking+for+an+entry-level+ML%2FAI+role" alt="AI proposes. A human signs. The system decides." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3200&pause=1200&color=9333EA&center=true&vCenter=true&width=680&lines=AI+proposes.+A+human+signs.+The+system+decides.;Applied+Software+Engineering+%C2%B7+Telkom+University;Looking+for+an+entry-level+ML%2FAI+role" alt="AI proposes. A human signs. The system decides." />
 </a>
 
 <br />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-armandalfarizy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/armandalfarizy)
-[![StrataCore](https://img.shields.io/badge/StrataCore-stratacore.dev-0ea5a4?style=for-the-badge&logo=cloudflare&logoColor=white)](https://stratacore.dev)
+[![StrataCore](https://img.shields.io/badge/StrataCore-stratacore.dev-4c1d95?style=for-the-badge&logo=cloudflare&logoColor=white)](https://stratacore.dev)
 [![KuroTech Lab](https://img.shields.io/badge/KuroTech_Lab-Bandung%2C_ID-0b1220?style=for-the-badge)](#about)
-[![Open to work](https://img.shields.io/badge/Open_to-ML%2FAI_roles-2ea44f?style=for-the-badge)](https://www.linkedin.com/in/armandalfarizy)
+[![Open to work](https://img.shields.io/badge/Open_to-ML%2FAI_roles-6d28d9?style=for-the-badge)](https://www.linkedin.com/in/armandalfarizy)
 
 **[About](#about)** · **[Featured work](#featured-work)** · **[Also building](#also-building)** · **[Public repositories](#public-repositories)** · **[Stack](#stack)** · **[Connect](#connect)**
 
@@ -209,6 +209,6 @@ I would rather publish a smaller claim I can prove.
 
 <sub>Questions about a public repository are welcome as GitHub issues or discussions.</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:0ea5a4,55:0f3d4a,100:0b1220&section=footer" alt="" width="100%" />
+<img src="./assets/footer.svg" alt="" width="100%" />
 
 </div>
