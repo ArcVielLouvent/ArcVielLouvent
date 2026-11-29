@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 90" width="1000" height="90" role="presentation" aria-hidden="true">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2e1065"/><stop offset="1" stop-color="#000000"/></linearGradient></defs>
+<rect width="1000" height="90" fill="url(#bg)"/>
+<g transform="translate(0 90) scale(1 -1)">
+<path d="M0 30.0 Q125.0 20.0 250.0 30.0 Q375.0 40.0 500.0 30.0 Q625.0 20.0 750.0 30.0 Q875.0 40.0 1000.0 30.0 Q1125.0 20.0 1250.0 30.0 Q1375.0 40.0 1500.0 30.0 Q1625.0 20.0 1750.0 30.0 Q1875.0 40.0 2000.0 30.0 L2000 90 L0 90 Z" fill="#000" fill-opacity="0.28"><animateTransform attributeName="transform" type="translate" from="0 0" to="-1000 0" dur="30s" repeatCount="indefinite"/></path>
+<path d="M0 42.0 Q83.3 32.0 166.7 42.0 Q250.0 52.0 333.3 42.0 Q416.7 32.0 500.0 42.0 Q583.3 52.0 666.7 42.0 Q750.0 32.0 833.3 42.0 Q916.7 52.0 1000.0 42.0 Q1083.3 32.0 1166.7 42.0 Q1250.0 52.0 1333.3 42.0 Q1416.7 32.0 1500.0 42.0 Q1583.3 52.0 1666.7 42.0 Q1750.0 32.0 1833.3 42.0 Q1916.7 52.0 2000.0 42.0 L2000 90 L0 90 Z" fill="#000" fill-opacity="0.42"><animateTransform attributeName="transform" type="translate" from="-1000 0" to="0 0" dur="22s" repeatCount="indefinite"/></path>
+<path d="M0 54.0 Q62.5 46.0 125.0 54.0 Q187.5 62.0 250.0 54.0 Q312.5 46.0 375.0 54.0 Q437.5 62.0 500.0 54.0 Q562.5 46.0 625.0 54.0 Q687.5 62.0 750.0 54.0 Q812.5 46.0 875.0 54.0 Q937.5 62.0 1000.0 54.0 Q1062.5 46.0 1125.0 54.0 Q1187.5 62.0 1250.0 54.0 Q1312.5 46.0 1375.0 54.0 Q1437.5 62.0 1500.0 54.0 Q1562.5 46.0 1625.0 54.0 Q1687.5 62.0 1750.0 54.0 Q1812.5 46.0 1875.0 54.0 Q1937.5 62.0 2000.0 54.0 L2000 90 L0 90 Z" fill="#000" fill-opacity="0.62"><animateTransform attributeName="transform" type="translate" from="0 0" to="-1000 0" dur="16s" repeatCount="indefinite"/></path>
+</g>
+</svg>
