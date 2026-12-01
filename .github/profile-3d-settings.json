@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-dark-purple.svg",
+  "backgroundColor": "#0a0a0a",
+  "foregroundColor": "#e5e5e5",
+  "strongColor": "#ffffff",
+  "weakColor": "#8a8a8a",
+  "radarColor": "#9333ea",
+  "growingAnimation": true,
+  "contribColors": [
+    "#1a1a1a",
+    "#2e1065",
+    "#4c1d95",
+    "#6d28d9",
+    "#9333ea"
+  ]
+}
