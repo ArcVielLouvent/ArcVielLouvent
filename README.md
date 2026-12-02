@@ -13,7 +13,7 @@
 [![KuroTech Lab](https://img.shields.io/badge/KuroTech_Lab-Bandung%2C_ID-0b1220?style=for-the-badge)](#about)
 [![Open to work](https://img.shields.io/badge/Open_to-ML%2FAI_roles-6d28d9?style=for-the-badge)](https://www.linkedin.com/in/armandalfarizy)
 
-**[About](#about)** · **[Featured work](#featured-work)** · **[Also building](#also-building)** · **[Public repositories](#public-repositories)** · **[Stack](#stack)** · **[Connect](#connect)**
+**[About](#about)** · **[Featured work](#featured-work)** · **[Also building](#also-building)** · **[Public repositories](#public-repositories)** · **[Activity](#activity)** · **[Stack](#stack)** · **[Connect](#connect)**
 
 </div>
 
@@ -178,6 +178,16 @@ Yomi was entered in the SANS Find Evil! hackathon and did not place. Its live co
 I would rather publish a smaller claim I can prove.
 
 </details>
+
+---
+
+## Activity
+
+<div align="center">
+
+<img src="./profile-3d-contrib/profile-dark-purple.svg" alt="3D contribution graph and GitHub statistics for ArcVielLouvent" width="100%" />
+
+</div>
 
 ---
 
