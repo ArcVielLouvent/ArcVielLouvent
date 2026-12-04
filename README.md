@@ -9,11 +9,12 @@
 <br />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-armandalfarizy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/armandalfarizy)
+[![DEV.to](https://img.shields.io/badge/DEV.to-arcsviel-0a0a0a?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/arcsviel)
 [![StrataCore](https://img.shields.io/badge/StrataCore-stratacore.dev-4c1d95?style=for-the-badge&logo=cloudflare&logoColor=white)](https://stratacore.dev)
 [![KuroTech Lab](https://img.shields.io/badge/KuroTech_Lab-Bandung%2C_ID-0b1220?style=for-the-badge)](#about)
 [![Open to work](https://img.shields.io/badge/Open_to-ML%2FAI_roles-6d28d9?style=for-the-badge)](https://www.linkedin.com/in/armandalfarizy)
 
-**[About](#about)** · **[Featured work](#featured-work)** · **[Also building](#also-building)** · **[Public repositories](#public-repositories)** · **[Activity](#activity)** · **[Stack](#stack)** · **[Connect](#connect)**
+**[About](#about)** · **[Featured work](#featured-work)** · **[Also building](#also-building)** · **[Public repositories](#public-repositories)** · **[Writing](#writing)** · **[Activity](#activity)** · **[Stack](#stack)** · **[Connect](#connect)**
 
 </div>
 
@@ -181,6 +182,20 @@ I would rather publish a smaller claim I can prove.
 
 ---
 
+## Writing
+
+Articles on [DEV.to](https://dev.to/arcsviel):
+
+| Article | Topics |
+|:--|:--|
+| [Scanning 50,000 WooCommerce Products Without Hitting a PHP Timeout](https://dev.to/arcsviel/scanning-50000-woocommerce-products-without-hitting-a-php-timeout-5fl) | WooCommerce · PHP · WordPress |
+| [The AI Code Trap: Why Junior Developers Should Use AI to Read Code, Not Write It](https://dev.to/arcsviel/the-ai-code-trap-why-junior-developers-should-use-ai-to-read-code-not-write-it-1bpo) | AI · career · learning |
+| [Beyond the API Wrapper: A Web Developer's Deep Dive into RAG](https://dev.to/arcsviel/demystifying-machine-learning-a-developers-guide-to-classification-vs-clustering-5ema) | AI · architecture · JavaScript |
+| [Under the Hood: Building a RESTful API from Scratch with Vanilla Node.js](https://dev.to/arcsviel/under-the-hood-building-a-restful-api-from-scratch-with-vanilla-nodejs-4n98) | Node.js · backend · architecture |
+| [Evaluating Client-Side Document Processing in Next.js: Architectural Trade-offs](https://dev.to/arcsviel/evaluating-client-side-document-processing-in-nextjs-architectural-trade-offs-1lni) | Next.js · React · architecture |
+
+---
+
 ## Activity
 
 <div align="center">
@@ -216,6 +231,7 @@ I would rather publish a smaller claim I can prove.
 **The fastest way to reach me is LinkedIn.**
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-/in/armandalfarizy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/armandalfarizy)
+[![DEV.to](https://img.shields.io/badge/Read_on_DEV.to-arcsviel-0a0a0a?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/arcsviel)
 
 <sub>Questions about a public repository are welcome as GitHub issues or discussions.</sub>
 
